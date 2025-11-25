@@ -101,16 +101,15 @@ export default function HeroSection() {
             onClick={() => {
               window.open(`https://wa.me/918489992015?text=${encodeURIComponent('Hi! I would like to order from Heat Nest Fast Foods.')}`, '_blank');
             }}
-            className="text-lg px-8 py-6 rounded-md hover-elevate active-elevate-2"
+            className="text-lg px-8 py-6 rounded-md hover-elevate active-elevate-2 bg-primary text-primary-foreground font-semibold"
             data-testid="button-order-now"
           >
             Order Now
           </Button>
           <Button
             size="lg"
-            variant="outline"
             onClick={scrollToMenu}
-            className="text-lg px-8 py-6 rounded-md hover-elevate active-elevate-2"
+            className="text-lg px-8 py-6 rounded-md hover-elevate active-elevate-2 bg-white/95 text-foreground font-semibold border-2 border-primary hover:bg-white"
             data-testid="button-explore-menu"
           >
             Explore Menu

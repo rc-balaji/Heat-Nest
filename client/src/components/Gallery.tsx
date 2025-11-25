@@ -1,5 +1,3 @@
-import { useEffect } from 'react';
-import 'glightbox/dist/css/glightbox.css';
 import chickenRiceImage from '@assets/generated_images/chicken_rice_dish.png';
 import chickenNoodlesImage from '@assets/generated_images/chicken_noodles_dish.png';
 import eggRiceImage from '@assets/generated_images/egg_rice_dish.png';
@@ -25,23 +23,19 @@ const galleryItems = [
 ];
 
 export default function Gallery() {
-  useEffect(() => {
-    // Dynamically import GLightbox to avoid SSR issues
-    const initGallery = async () => {
-      const { default: GLightbox } = await import('glightbox');
-      const lightbox = new (GLightbox as any)({
-        selector: '.gallery-item',
-        touchNavigation: true,
-        loop: true,
-      });
-
-      return () => {
-        lightbox.destroy();
-      };
-    };
-
-    initGallery();
-  }, []);
+  const handleImageClick = (imageSrc: string, title: string) => {
+    const newWindow = window.open();
+    if (newWindow) {
+      newWindow.document.body.innerHTML = `
+        <div style="display: flex; align-items: center; justify-content: center; height: 100vh; background: #000;">
+          <div style="text-align: center;">
+            <img src="${imageSrc}" alt="${title}" style="max-width: 90vw; max-height: 90vh; border-radius: 8px;" />
+            <p style="color: #fff; margin-top: 16px; font-size: 18px;">${title}</p>
+          </div>
+        </div>
+      `;
+    }
+  };
 
   return (
     <section className="py-16 md:py-24 bg-background" data-testid="section-gallery">
@@ -58,11 +52,10 @@ export default function Gallery() {
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4 md:gap-6 auto-rows-[250px]">
             {galleryItems.map((item, index) => (
-              <a
+              <button
                 key={index}
-                href={item.image}
-                className="gallery-item relative group overflow-hidden rounded-md hover-elevate transition-all"
-                data-title={item.title}
+                onClick={() => handleImageClick(item.image, item.title)}
+                className="relative group overflow-hidden rounded-md hover-elevate transition-all cursor-pointer text-left"
                 data-testid={`gallery-item-${index}`}
               >
                 <img
@@ -75,7 +68,7 @@ export default function Gallery() {
                 <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-4">
                   <p className="text-white font-semibold text-lg">{item.title}</p>
                 </div>
-              </a>
+              </button>
             ))}
           </div>
         </div>

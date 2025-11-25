@@ -11,7 +11,7 @@ export default function HeroSection() {
   useEffect(() => {
     // Typewriter animation for tagline
     if (taglineRef.current) {
-      const text = 'Premium Fast Food, Delivered Fresh';
+      const text = 'Where Flavor Meets Fire';
       taglineRef.current.textContent = '';
 
       gsap.fromTo(
@@ -89,16 +89,33 @@ export default function HeroSection() {
           FAST FOODS
         </h2>
 
-        <p ref={taglineRef} className="text-xl md:text-2xl text-white/90 mb-12 max-w-2xl min-h-8" data-testid="text-hero-tagline" />
+        <p ref={taglineRef} className="text-xl md:text-2xl text-white/90 mb-6 max-w-2xl min-h-8 font-serif" data-testid="text-hero-tagline" />
 
-        <Button
-          size="lg"
-          onClick={scrollToMenu}
-          className="text-lg px-8 py-6 rounded-md hover-elevate active-elevate-2"
-          data-testid="button-explore-menu"
-        >
-          Explore Menu
-        </Button>
+        <p className="text-lg md:text-xl text-white/80 mb-12 max-w-3xl leading-relaxed" data-testid="text-hero-description">
+          Experience the finest gourmet fast food crafted with passion, served with royal elegance
+        </p>
+
+        <div className="flex flex-col sm:flex-row gap-4 justify-center" data-testid="group-hero-buttons">
+          <Button
+            size="lg"
+            onClick={() => {
+              window.open(`https://wa.me/918489992015?text=${encodeURIComponent('Hi! I would like to order from Heat Nest Fast Foods.')}`, '_blank');
+            }}
+            className="text-lg px-8 py-6 rounded-md hover-elevate active-elevate-2"
+            data-testid="button-order-now"
+          >
+            Order Now
+          </Button>
+          <Button
+            size="lg"
+            variant="outline"
+            onClick={scrollToMenu}
+            className="text-lg px-8 py-6 rounded-md hover-elevate active-elevate-2"
+            data-testid="button-explore-menu"
+          >
+            Explore Menu
+          </Button>
+        </div>
 
         <div className="absolute bottom-8 animate-float" data-testid="icon-scroll-indicator">
           <ChevronDown className="w-8 h-8 text-primary" />

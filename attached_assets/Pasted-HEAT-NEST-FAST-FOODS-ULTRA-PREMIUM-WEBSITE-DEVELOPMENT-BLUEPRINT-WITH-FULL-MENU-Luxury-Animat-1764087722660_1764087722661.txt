@@ -1,0 +1,377 @@
+HEAT NEST FAST FOODS — ULTRA PREMIUM WEBSITE DEVELOPMENT BLUEPRINT (WITH FULL MENU)
+Luxury | Animated | Fast Food Landing Page | Fully Interactive | Restaurant-Grade Design
+📌 1. FULL MENU DATA (INTEGRATED INTO DESIGN)
+🎁 LIFETIME SPECIAL OFFER — HIGHLIGHTED SECTION
+
+A premium gold-ribbon badge will display the offer with pulsing animation.
+
+Buy ANY 2 & Get 1 FREE
+
+Buy 2 of the following (choose any):
+
+Chicken Rice
+
+Chicken Noodles
+
+Veg Rice
+
+Veg Noodles
+
+Get 1 FREE (choose 1):
+
+Chicken 65 — 100gm (FREE)
+
+Soya 65 — 100gm (FREE)
+
+Special offer will be shown with:
+✔ Glowing gold ribbon
+✔ Animated countdown border
+✔ Floating spark particles
+✔ Soft pulsating background
+
+🍗 2. NON-VEG DELIGHTS SECTION (PREMIUM LAYOUT)
+⭐ Chef’s Rice & Noodle Specials
+Item	Full	Half
+Chicken Rice	₹90	₹45
+Chicken Noodles	₹90	₹45
+Egg Rice	₹80	₹40
+Egg Noodles	₹80	₹40
+
+💎 Animations:
+
+Count-up animation for prices
+
+Steam animation on hot dishes
+
+Royal gold hover border
+
+❤️ Hearty Bites — Protein-Packed Treats
+Item	Quantity	Price
+Chicken 65	100g	₹30
+Chicken Boneless	100g	₹30
+Chicken Leg	1 piece	₹40
+Chicken Lollipop	2 pcs	₹30
+
+🔥 Hover interactions:
+
+3D card flip
+
+Red-hot spicy flame icon if spicy
+
+Soft glow around food images
+
+🥗 3. VEG WONDERS SECTION (PREMIUM GREEN THEME)
+🌱 Veg Rice & Noodle Creations
+Item	Full	Half
+Veg Rice	₹70	₹35
+Veg Noodles	₹70	₹35
+Cauliflower Rice	₹90	₹45
+
+🍃 Hover effect:
+
+Green neon highlight
+
+Fresh leaf icon animation
+
+🥦 Green Goodness Bites — Tasty Veg Sides
+Item	Quantity	Price
+Cauliflower Chilli	100g	₹40
+Soyabean 65	100g	₹25
+
+✨ Cards include:
+
+Soft green glow
+
+Floating vegetable icons
+
+Animated shadows
+
+📍 4. CONTACT & LOCATION SECTION (PREMIUM UI)
+
+Styled with golden borders and dark brown background.
+
+📞 Phone: +91 8489992015
+📍 Address:
+
+Cont, Girls School, Opp. Mangalam Road,
+Paliadam, Tamil Nadu 641664
+
+📸 Instagram: @heatnest2311am
+
+Extras:
+
+Click-to-call
+
+WhatsApp floating order button
+
+Embedded Google Map with custom gold map marker
+
+🎨 5. STYLE, UI & ANIMATION (SUPER ENHANCED)
+Hero Section:
+
+Cinematic gold gradient overlay
+
+Flame logo flicker animation
+
+Floating smoke effects
+
+Smooth scroll arrows
+
+Large photorealistic food montage
+
+Menu Sections:
+
+Parallax food cards
+
+Animated category headers
+
+Glossy luxury card textures
+
+Gold foil hover animation on prices
+
+Sticky sidebar category nav (desktop)
+
+Premium Dividers:
+
+Torn paper edges
+
+Gold foil brush strokes
+
+Embossed flame icons
+
+Wavy section separators
+
+🚀 6. TECHNOLOGY STACK
+Core
+
+HTML5
+
+CSS3 + SCSS
+
+Vanilla JS (ES6+)
+
+GSAP for animations
+
+AOS for scroll reveal
+
+GLightbox for gallery
+
+Performance
+
+Lazy-loaded images
+
+WebP optimized photos
+
+CSS & JS minification
+
+Preloaded fonts
+
+📱 7. MOBILE RESPONSIVE LAYOUT (PREMIUM UPGRADE)
+
+Mobile:
+
+Single-column menu list
+
+Floating WhatsApp order button
+
+Compact offer ribbon
+
+Tablet:
+
+2-column food menu
+
+Medium hero image
+
+Desktop:
+
+3–4 column layout
+
+Cinematic animations enabled
+
+Parallax scrolling active
+
+🧩 8. FINAL ULTRA-PREMIUM TOUCHES
+
+Gold shimmering button borders
+
+Noise-texture luxury backgrounds
+
+Particle system for hero section
+
+Soft ambient flame light glow
+
+Full-screen image lightbox
+
+Preloader animation (flame igniting → logo reveal)
+
+✨ CUSTOM CURSOR FEATURES (FULL SYSTEM)
+🎯 1. Primary Cursor – Luxury Gold Dot
+
+Small circular dot
+
+Color: Gold (#C9A961)
+
+Smooth 0.15s follow delay
+
+Slight chrome reflection animation
+
+Subtle glow ring around it
+
+Smooth trailing effect
+
+Effects:
+
+Smooth easing movement
+
+Gentle scaling on movement
+
+Soft shadows for depth
+
+🌟 2. Hover Cursor – Magnetic Interaction
+
+When hovering over:
+
+Buttons
+
+Menu cards
+
+Images
+
+Links
+
+Icons
+
+The cursor transforms into:
+
+✔ Medium-size gold-glow circle
+✔ Magnetic attraction effect
+✔ Text distortion wave animation
+✔ Smooth expanding ripple
+
+Animation:
+
+Growing from 8px → 25px
+
+Golden pulse glowing outward
+
+Soft glow spike animation (premium feel)
+
+Elements slightly move toward cursor (magnet effect)
+
+🔥 3. Click Cursor – Fire Pulse Burst
+
+When clicking, the cursor generates:
+
+🔥 Micro fire-pulse explosion animation
+🔥 Two golden circles expanding outward
+🔥 Heat ripple effect (subtle, premium)
+
+Looks like:
+
+A tiny flame spark pops and dissolves in <200ms.
+This matches the brand name HEAT NEST perfectly.
+
+🪄 4. Special Cursor Variants (Auto Switch)
+📌 Hero Section Cursor
+
+Flame-colored gradient
+
+Trail effect following movement
+
+Glow intensity increases near CTA buttons
+
+📌 Menu Section Cursor
+
+Food icon hover effect:
+
+Over non-veg items → chicken leg icon flash
+
+Over veg items → green leaf flash
+
+Soft parallax tilt on food cards
+
+📌 Special Offer Section Cursor
+
+Golden ticket icon cursor
+
+Shimmering borders when hovered
+
+Pulse effect synced with offer animation
+
+⚡ 5. Cursor Trails (Optional Premium Add-on)
+🔸 Gold Particle Trail
+
+4–8 tiny particles follow cursor
+
+Fade out smoothly
+
+No heavy performance impact
+
+🔸 Heat Wave Trail
+
+Very subtle heat distortion following cursor
+
+Only active in hero section
+
+🔸 Sparkle Trail
+
+Tiny golden spark flashes
+
+Activates on scroll or menu hover
+
+💎 6. Cursor-Based Micro Interactions
+
+These enhance the feeling of luxury:
+
+✔ Cards tilt toward mouse
+✔ Buttons grow magnetically
+✔ Icons bounce slightly on hover
+✔ Background flames react to cursor movement
+✔ Section dividers shimmer when cursor passes over
+🖥️ 7. Technology Used
+
+JavaScript (GSAP)
+
+CSS3 blending modes
+
+Mix-blend overlays
+
+SVG + Lottie for fire animations
+
+GPU-accelerated transformations
+
+Cursor animations remain super smooth on all devices.
+
+📱 8. Mobile-Friendly Behavior
+
+Since mobile has no cursor:
+
+Cursor system automatically disables
+
+Touch ripple animations take over
+
+Gold highlight ripple on tap
+
+Smooth card press feedback
+
+🔥 Now your website specification includes:
+
+✅ Full menu
+✅ Premium animations
+✅ High-end branding
+✅ Luxury cursor system
+✅ Full-page interactions
+✅ Responsive design
+✅ Hero cinematics
+✅ Contact details
+✅ Offer highlighting
+
+✅ NEXT STEP
+
+I can now generate the complete fully animated single-page website with:
+✔ Full menu integrated
+✔ Premium animations
+✔ Royal color palette
+✔ Perfect responsive design
+✔ Cinematic hero section
+✔ Working buttons, effects, interactions

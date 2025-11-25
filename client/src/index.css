@@ -465,4 +465,10 @@
     background-size: 1000px 100%;
     animation: gold-shimmer 3s infinite;
   }
+
+  /* Fixed navigation styling */
+  nav {
+    background-color: hsl(var(--card) / 1) !important;
+    backdrop-filter: blur(4px);
+  }
 }

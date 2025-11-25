@@ -24,7 +24,7 @@ export default function Navigation() {
   };
 
   return (
-    <nav className="fixed top-0 left-0 right-0 z-40 bg-card/95 backdrop-blur-md border-b border-card-border" data-testid="navigation">
+    <nav className="fixed top-0 left-0 right-0 z-40 bg-card backdrop-blur-sm border-b border-card-border shadow-md" data-testid="navigation">
       <div className="container mx-auto px-4">
         <div className="max-w-7xl mx-auto flex items-center justify-between h-16 md:h-20">
           <div className="flex items-center gap-2" data-testid="nav-logo">

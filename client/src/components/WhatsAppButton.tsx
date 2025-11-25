@@ -9,13 +9,15 @@ export default function WhatsAppButton() {
   };
 
   return (
-    <Button
-      size="icon"
-      onClick={handleWhatsApp}
-      className="fixed bottom-6 right-6 w-14 h-14 md:w-16 md:h-16 rounded-full bg-green-600 hover:bg-green-700 text-white shadow-lg z-50 animate-float"
-      data-testid="button-whatsapp"
-    >
-      <MessageCircle className="w-7 h-7 md:w-8 md:h-8" />
-    </Button>
+    <div className="fixed bottom-6 right-6 z-50">
+      <Button
+        size="icon"
+        onClick={handleWhatsApp}
+        className="w-14 h-14 md:w-16 md:h-16 rounded-full bg-green-600 hover:bg-green-700 text-white shadow-lg animate-float"
+        data-testid="button-whatsapp"
+      >
+        <MessageCircle className="w-7 h-7 md:w-8 md:h-8" />
+      </Button>
+    </div>
   );
 }

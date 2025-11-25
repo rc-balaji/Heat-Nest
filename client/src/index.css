@@ -375,4 +375,94 @@
   .animate-ribbon-pulse {
     animation: ribbon-pulse 1.5s ease-in-out infinite;
   }
+
+  /* 3D flip animation */
+  @keyframes card-flip-3d {
+    0% {
+      transform: rotateY(0deg) rotateX(0deg);
+    }
+    50% {
+      transform: rotateY(180deg) rotateX(5deg);
+    }
+    100% {
+      transform: rotateY(360deg) rotateX(0deg);
+    }
+  }
+
+  .animate-card-flip-3d {
+    perspective: 1000px;
+    transform-style: preserve-3d;
+    animation: card-flip-3d 0.6s ease-in-out;
+  }
+
+  /* Steam particle effect */
+  @keyframes steam-float {
+    0% {
+      transform: translateY(0) translateX(0) scale(1);
+      opacity: 0.8;
+    }
+    100% {
+      transform: translateY(-40px) translateX(20px) scale(0.5);
+      opacity: 0;
+    }
+  }
+
+  .steam-particle {
+    animation: steam-float 2s ease-out infinite;
+  }
+
+  /* Staggered fade-in */
+  @keyframes stagger-fade-in {
+    from {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  .animate-stagger-1 { animation: stagger-fade-in 0.5s ease-out 0.1s both; }
+  .animate-stagger-2 { animation: stagger-fade-in 0.5s ease-out 0.2s both; }
+  .animate-stagger-3 { animation: stagger-fade-in 0.5s ease-out 0.3s both; }
+  .animate-stagger-4 { animation: stagger-fade-in 0.5s ease-out 0.4s both; }
+  .animate-stagger-5 { animation: stagger-fade-in 0.5s ease-out 0.5s both; }
+
+  /* Scroll reveal */
+  @keyframes scroll-reveal {
+    from {
+      opacity: 0;
+      transform: translateY(40px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  .animate-scroll-reveal {
+    animation: scroll-reveal 0.8s ease-out forwards;
+  }
+
+  /* Gold shimmer effect */
+  @keyframes gold-shimmer {
+    0% {
+      background-position: -1000px 0;
+    }
+    100% {
+      background-position: 1000px 0;
+    }
+  }
+
+  .gold-shimmer {
+    background: linear-gradient(
+      90deg,
+      transparent,
+      rgba(201, 169, 97, 0.3),
+      transparent
+    );
+    background-size: 1000px 100%;
+    animation: gold-shimmer 3s infinite;
+  }
 }

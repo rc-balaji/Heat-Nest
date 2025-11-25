@@ -1,8 +1,52 @@
 import { ChevronDown, Flame } from 'lucide-react';
 import { Button } from '@/components/ui/button';
+import { useEffect, useRef } from 'react';
+import gsap from 'gsap';
 import heroImage from '@assets/generated_images/hero_background_food_montage.png';
 
 export default function HeroSection() {
+  const taglineRef = useRef<HTMLParagraphElement>(null);
+  const bgRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    // Typewriter animation for tagline
+    if (taglineRef.current) {
+      const text = 'Premium Fast Food, Delivered Fresh';
+      taglineRef.current.textContent = '';
+
+      gsap.fromTo(
+        taglineRef.current,
+        { opacity: 0 },
+        { opacity: 1, duration: 0.5, delay: 0.5 }
+      );
+
+      let charIndex = 0;
+      const typeInterval = setInterval(() => {
+        if (charIndex < text.length) {
+          taglineRef.current!.textContent += text[charIndex];
+          charIndex++;
+        } else {
+          clearInterval(typeInterval);
+        }
+      }, 50);
+
+      return () => clearInterval(typeInterval);
+    }
+  }, []);
+
+  // Parallax effect on scroll
+  useEffect(() => {
+    const handleScroll = () => {
+      if (bgRef.current) {
+        const scrolled = window.scrollY;
+        bgRef.current.style.backgroundPosition = `center ${scrolled * 0.5}px`;
+      }
+    };
+
+    window.addEventListener('scroll', handleScroll);
+    return () => window.removeEventListener('scroll', handleScroll);
+  }, []);
+
   const scrollToMenu = () => {
     const menuSection = document.getElementById('menu');
     menuSection?.scrollIntoView({ behavior: 'smooth' });
@@ -11,7 +55,8 @@ export default function HeroSection() {
   return (
     <section className="relative h-screen w-full overflow-hidden" data-testid="section-hero">
       <div
-        className="absolute inset-0 bg-cover bg-center"
+        ref={bgRef}
+        className="absolute inset-0 bg-cover bg-center transition-all duration-300"
         style={{ backgroundImage: `url(${heroImage})` }}
       >
         <div className="absolute inset-0 bg-gradient-to-b from-black/70 via-black/50 to-black/70" />
@@ -44,9 +89,7 @@ export default function HeroSection() {
           FAST FOODS
         </h2>
 
-        <p className="text-xl md:text-2xl text-white/90 mb-12 max-w-2xl" data-testid="text-hero-tagline">
-          Premium Fast Food, Delivered Fresh
-        </p>
+        <p ref={taglineRef} className="text-xl md:text-2xl text-white/90 mb-12 max-w-2xl min-h-8" data-testid="text-hero-tagline" />
 
         <Button
           size="lg"

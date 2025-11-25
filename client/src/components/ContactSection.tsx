@@ -1,4 +1,4 @@
-import { Phone, MapPin, Instagram } from 'lucide-react';
+import { Phone, MapPin, Instagram, Clock } from 'lucide-react';
 import { Card, CardContent } from '@/components/ui/card';
 
 export default function ContactSection() {
@@ -13,6 +13,11 @@ export default function ContactSection() {
   const handleMapClick = () => {
     window.open('https://www.google.com/maps/search/?api=1&query=Girls+School+Opposite+Mangalam+Road+Paliadam+Tamil+Nadu+641664', '_blank');
   };
+
+  const openingHours = [
+    { day: 'Monday - Friday', time: '10:00 AM - 11:00 PM' },
+    { day: 'Saturday - Sunday', time: '9:00 AM - 12:00 AM' },
+  ];
 
   return (
     <section className="py-16 md:py-24 bg-card" data-testid="section-contact">
@@ -56,6 +61,18 @@ export default function ContactSection() {
                       Cont, Girls School, Opp. Mangalam Road,<br />
                       Paliadam, Tamil Nadu 641664
                     </p>
+                  </div>
+                </div>
+
+                <div className="flex items-start gap-4 p-4 rounded-md" data-testid="section-hours">
+                  <Clock className="w-6 h-6 md:w-8 md:h-8 text-primary flex-shrink-0 mt-1" />
+                  <div>
+                    <p className="text-sm text-muted-foreground mb-2">Hours</p>
+                    {openingHours.map((hour, idx) => (
+                      <p key={idx} className="text-lg md:text-xl text-card-foreground" data-testid={`text-hours-${idx}`}>
+                        {hour.day}: <span className="font-semibold text-primary">{hour.time}</span>
+                      </p>
+                    ))}
                   </div>
                 </div>
 
